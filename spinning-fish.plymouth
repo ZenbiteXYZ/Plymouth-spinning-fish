@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Spinning Fish
+Description=Plymouth theme with spinning fish
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/spinning-fish
+ScriptFile=/usr/share/plymouth/themes/spinning-fish/spinning-fish.script
