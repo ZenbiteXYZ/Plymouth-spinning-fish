@@ -4,5 +4,5 @@ Description=Plymouth theme with spinning fish
 ModuleName=script
 
 [script]
-ImageDir=/usr/share/plymouth/themes/spinning-fish
+ImageDir=/usr/share/plymouth/themes/spinning-fish/images
 ScriptFile=/usr/share/plymouth/themes/spinning-fish/spinning-fish.script
