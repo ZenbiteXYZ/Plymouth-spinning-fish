@@ -17,7 +17,7 @@ Ensure you have `plymouth` installed and configured in your initramfs.
 Clone the repository and run the installation script:
 
 ```bash
-git clone [https://github.com/ZenbiteXYZ/Plymouth-spinning-fish.git](https://github.com/ZenbiteXYZ/Plymouth-spinning-fish.git)
+git clone https://github.com/ZenbiteXYZ/Plymouth-spinning-fish.git
 cd spinning-fish
 chmod +x install.sh
 ./install.sh
