@@ -18,6 +18,6 @@ Clone the repository and run the installation script:
 
 ```bash
 git clone https://github.com/ZenbiteXYZ/Plymouth-spinning-fish.git
-cd spinning-fish
+cd Plymouth-spinning-fish
 chmod +x install.sh
 ./install.sh
